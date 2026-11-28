@@ -23,5 +23,4 @@ De las reseñas ¿Cuál fue la que tardo más días en llegarle el producto, la 
 **Respuesta:** `100000`
 
 ## Imagen de dataset de métricas clave
-
-![Dataset métricas: Reviews Digitales](resumen.png)
+![Dataset métricas: Reviews Digitales](img/resumen.png)
