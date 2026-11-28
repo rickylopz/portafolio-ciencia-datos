@@ -11,6 +11,6 @@
 * **Gráfico de Recomendación x Customer Satisfaction - Antes**
 ![Gráfico 2 - Antes](img/grafico2.png)
 
-* **Gráfico de Recomendación x Customer Satisfaction - Antes**
+* **Gráfico de Recomendación x Customer Satisfaction - Después**
 ![Gráfico 2 - Después](img/grafico2-1.png)
 
