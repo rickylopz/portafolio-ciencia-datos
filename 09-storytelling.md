@@ -8,5 +8,10 @@
 
 ## Storyboard con títulos y gráficos que utilizaría
 
-![Storyboard Digital Customer Reviews](img/storyboard.png)
+![Storyboard Online Customer Reviews](img/storyboard.png)
+
+
+
+
+
 
