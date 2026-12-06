@@ -12,7 +12,7 @@
 
 ## Análisis
 * **Exploración y segmentación:** Cruce de calificación en estrellas, verificación de compra, estacionalidad mensual y puntaje de sospecha (`Fake_Review_Score`).
-* **Modelado predictivo (Regresión):** Entrenamiento y evaluación de modelos para estimar `Customer_Satisfaction_Score` evitando fuga de datos (`Star_Rating` y `Product_Quality_Score`). **[PENDIENTE: métricas finales RMSE/MAE del modelo seleccionado]**.
+* **Modelado predictivo (Regresión):** Entrenamiento y evaluación de modelos para estimar `Customer_Satisfaction_Score` evitando fuga de datos (`Star_Rating` y `Product_Quality_Score`). 
 
 ## Hallazgos
 * El **70.0%** de las reseñas son positivas (4–5 estrellas) y el **44.9%** tienen 5 estrellas.
@@ -21,7 +21,7 @@
 * El último trimestre (Q4) concentra el **36%** de las reseñas sospechosas; **Mobile App** y **Website** acumulan el **70%** del riesgo.
 
 ## Dashboard
-* Storyboard ejecutivo de 5 cuadros en **Power BI** orientado a *Trust & Safety* y Producto Digital para activar filtros preventivos en compras no verificadas antes de Q4. **[PENDIENTE: enlace o captura del tablero]**.
+* Storyboard ejecutivo de 5 cuadros en **Power BI** orientado a *Trust & Safety* y Producto Digital para activar filtros preventivos en compras no verificadas antes de Q4.
 
 ## Consideraciones éticas
 * **Sesgos:** Desbalance hacia calificaciones positivas (70%) y concentración estacional en diciembre.
