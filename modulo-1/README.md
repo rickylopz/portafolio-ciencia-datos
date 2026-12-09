@@ -1,6 +1,6 @@
 # portafolio-ciencia-datos
 
-# Predicción de Satisfacción y Detección de Reseñas Sospechosas en E-commerce
+# Detección de Reseñas Sospechosas en E-commerce
 
 ## Pregunta
 ¿Qué relación existe entre la verificación de compra, la calificación en estrellas, la estacionalidad y la plataforma con el índice de sospecha de reseña falsa (`Fake_Review_Score`)? *(Pregunta exploratoria)*
