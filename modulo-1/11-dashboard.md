@@ -7,7 +7,7 @@
 * **Segmentador:** Tipo de plataforma donde se realizó la review
 * **Medidas:** Total de reseñas de alto riesgo y promedio de star rating de reseñas de alto riesgo
 
-![Dashboard - Reseñas Alto Riesgo por Plataforma](img/dashboard.png)
+
 
 # Este tablero me permite decidir...
 En qué plataforma y qué meses deben ser una prioridad aplicar algún tipo de acción para mitigar las reseñas de alto riesgo

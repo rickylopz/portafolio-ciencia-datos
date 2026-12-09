@@ -1,28 +1,44 @@
-# portafolio-ciencia-datos
+# Portafolio de Ciencia de Datos — Ricardo López Arjona
 
-# Predicción de Satisfacción y Detección de Reseñas Sospechosas en E-commerce
+Repositorio del **Diplomado en Ciencia de Datos** (Facultad de Matemáticas, UADY), donde documento proyectos aplicados de análisis exploratorio, visualización de datos, inteligencia de negocios y automatización.
 
-## Pregunta
-¿Qué relación existe entre la verificación de compra, la calificación en estrellas, la estacionalidad y la plataforma con el índice de sospecha de reseña falsa (`Fake_Review_Score`)? *(Pregunta exploratoria)*
+---
 
-## Datos
-* **Fuente:** Dataset público *E-Commerce Customer Reviews 2026* (Kaggle).
-* **Volumen:** 100,000 reseñas y 47 variables depuradas en 18 categorías, 4 plataformas y 12 países.
-* **Limpieza:** Estandarización de fechas (`DD/MM/AAAA`), eliminación de identificadores sin valor analítico y depuración de columnas constantes sin varianza.
+## Sobre mí
 
-## Análisis
-* **Exploración y segmentación:** Cruce de calificación en estrellas, verificación de compra, estacionalidad mensual y puntaje de sospecha (`Fake_Review_Score`).
-* **Modelado predictivo (Regresión):** Entrenamiento y evaluación de modelos para estimar `Customer_Satisfaction_Score` evitando fuga de datos (`Star_Rating` y `Product_Quality_Score`). 
+Soy **Ricardo López Arjona**, Ingeniero Industrial y de Sistemas egresado del Tecnológico de Monterrey (ITESM). Actualmente me desempeño como **Coordinador de Experiencia del Cliente (CX) en Bepensa**, colaborando también con los equipos de Transformación Digital e Innovación en iniciativas de adopción e implementación de Inteligencia Artificial.
 
-## Hallazgos
-* El **70.0%** de las reseñas son positivas (4–5 estrellas) y el **44.9%** tienen 5 estrellas.
-* El **30.0%** de las reseñas provienen de compras no verificadas, donde el índice promedio de sospecha sube **56%** (de 0.27 a 0.42).
-* El **100%** de las reseñas de alto riesgo (`Fake_Review_Score >= 0.50`, 11,103 casos) son no verificadas; el **91.2%** tiene 5 estrellas y el **8.8%** tiene 1 estrella.
-* El último trimestre (Q4) concentra el **36%** de las reseñas sospechosas; **Mobile App** y **Website** acumulan el **70%** del riesgo.
+* **Enfoque analítico:** Transformar datos operativos y de experiencia del cliente (cuantitativos y cualitativos) en tableros automatizados y decisiones de negocio accionables.
+* **Roles de interés:** Arquitecto de Datos y Business Intelligence (BI).
+* **Herramientas:** Excel, Power BI, Python (`pandas`, `matplotlib`), SQL y Git/GitHub.
 
-## Dashboard
-* Storyboard ejecutivo de 5 cuadros en **Power BI** orientado a *Trust & Safety* y Producto Digital para activar filtros preventivos en compras no verificadas antes de Q4.
+---
 
-## Consideraciones éticas
-* **Sesgos:** Desbalance hacia calificaciones positivas (70%) y concentración estacional en diciembre.
-* **Uso responsable:** Los puntajes de fraude y sentimiento son probabilísticos; sirven para priorizar revisiones preventivas, nunca para sancionar cuentas automáticamente sin validación humana.
+## Estructura del Portafolio
+
+### [Módulo 1 · Fundamentos, Visualización y Storytelling con Datos](./modulo-1/README.md)
+> *Resumen ejecutivo del proyecto del módulo: [**Ver README del Módulo 1 →**](./modulo-1/README.md)*
+
+#### Entregables y actividades (`modulo-1/`)
+| # | Archivo | Tema |
+| :-: | :--- | :--- |
+| 01 | [`01-perfil.md`](./modulo-1/01-perfil.md) | Perfil profesional, datos actuales y problema de negocio a resolver. |
+| 02 | [`02-del-problema-a-la-tarea.md`](./modulo-1/02-del-problema-a-la-tarea.md) | Traducción de un problema de negocio (NPS) a pregunta analítica y tipo de tarea. |
+| 03 | [`03-ficha-proyecto.md`](./modulo-1/03-ficha-proyecto.md) | Definición del dataset (*E-Commerce Customer Reviews 2026*), pregunta y variables clave. |
+| 04 | [`04-mi-primer-commit.md`](./modulo-1/04-mi-primer-commit.md) | Control de versiones en Git (`status`, `add`, `commit`, `push`, `log`, `checkout`, `revert`). |
+| 05 | [`05-datos-ordenados.md`](./modulo-1/05-datos-ordenados.md) | Limpieza, estandarización de fechas y depuración de 100,000 registros en Excel. |
+| 06 | [`06-funciones-excel.md`](./modulo-1/06-funciones-excel.md) | Transformación y análisis de variables mediante funciones en Excel. |
+| 07 | [`07-tablas-dinamicas.md`](./modulo-1/07-tablas-dinamicas.md) | Agregación y cruce multidimensional mediante tablas dinámicas. |
+| 08 | [`08-visualizacion.md`](./modulo-1/08-visualizacion.md) | Principios de diseño visual y selección de gráficos efectivos. |
+| 09 | [`09-storytelling.md`](./modulo-1/09-storytelling.md) | Construcción de narrativa visual (*storyboard* de 5 cuadros) enfocada a decisión. |
+| 10 | [`10-power-bi.md`](./modulo-1/10-power-bi.md) | Modelado de datos y creación de medidas DAX en Power BI. |
+| 11 | [`11-dashboard.md`](./modulo-1/11-dashboard.md) | Diseño e integración del tablero ejecutivo final en Power BI. |
+| 12 | [`12-etica.md`](./modulo-1/12-etica.md) | Checklist ético, caso Cathy O’Neil (COMPAS) y ficha técnica (*Datasheet*) del dataset. |
+| 13 | [`13-ia.md`](./modulo-1/13-ia.md) | Uso responsable y productivo de herramientas de IA en flujos de ciencia de datos. |
+| 14 | [`14-siguientes-pasos.md`](./modulo-1/14-siguientes-pasos.md) | Hoja de ruta técnica y evolución del proyecto hacia modelos predictivos. |
+| 15 | [`15-reflexion.md`](./modulo-1/15-reflexion.md) | Aprendizajes clave y retrospectiva del Módulo 1. |
+
+#### Recursos del proyecto (`modulo-1/`)
+* **Tablero interactivo (Power BI):** [`modulo-1/archivos/datasetCS.pbix`](./modulo-1/archivos/datasetCS.pbix)
+* **Dataset depurado:** [`modulo-1/datos/ecommerce_customer_reviews_2026 - Actualizado.csv`](./modulo-1/datos/ecommerce_customer_reviews_2026%20-%20Actualizado.csv)
+* **Evidencias y gráficos:** [`modulo-1/img/`](./modulo-1/img/)
