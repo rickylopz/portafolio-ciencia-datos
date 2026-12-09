@@ -3,7 +3,7 @@
 # Predicción de Satisfacción y Detección de Reseñas Sospechosas en E-commerce
 
 ## Pregunta
-¿Qué puntaje de satisfacción (`Customer_Satisfaction_Score`) tendrá una nueva reseña a partir de los atributos operativos del pedido, la categoría del producto y el sentimiento del comentario? *(Pregunta predictiva / Tarea de regresión).*
+¿Qué relación existe entre la verificación de compra, la calificación en estrellas, la estacionalidad y la plataforma con el índice de sospecha de reseña falsa (`Fake_Review_Score`)? *(Pregunta exploratoria)*
 
 ## Datos
 * **Fuente:** Dataset público *E-Commerce Customer Reviews 2026* (Kaggle).
